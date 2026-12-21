@@ -28,6 +28,7 @@ const SITES = [
   ['http://mawaeed-almustashfa.netlify.app/', 'مواعيد المستشفى'],
   ['http://lamma-app-514.netlify.app/', 'لمّة (ضيافة وهدايا)'],
   ['https://laqta.tahalufapp.com/', 'عروض لقطة يومياً'],
+  ['https://mothuq-business.netlify.app/', 'موثوق الأعمال'],
 ];
 const SITEMAPS = ['https://blog.tahalufapp.com/sitemap.xml', 'https://remote.tahalufapp.com/sitemap.xml', 'https://workshop.tahalufapp.com/sitemap.xml', 'https://kovera.tahalufapp.com/sitemap.xml', 'https://almtngl-ksa.com/sitemap_index.xml', 'https://mtnqel.com/sitemap.xml', 'https://fadfadah.mtnqel.com/sitemap.xml', 'https://mouthaqsa.com/sitemap.xml', 'https://souqalharaj1.com/sitemap.xml', 'http://mawaeed-almustashfa.netlify.app/sitemap.xml'];
 
