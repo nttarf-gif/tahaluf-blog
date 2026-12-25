@@ -40,3 +40,5 @@
 - فحص 2026-12-22: لا مشاريع ويب جديدة؛ lamma.tahalufapp.com ما زال بلا DNS؛ almtngl-ksa.com ما زال 403 (الاستضافة منتهية)؛ باقي المواقع ترد 200 (بما فيها laqta وmothuq-business)؛ أداة Netlify غير متاحة.
 
 - فحص 2026-12-23: لا مشاريع ويب جديدة؛ almtngl-ksa.com عاد يرد 200 (الاستضافة تعمل)؛ lamma.tahalufapp.com ما زال بلا DNS؛ باقي المواقع 200؛ أداة Netlify غير متاحة.
+
+- فحص 2026-12-25: لا مشاريع ويب جديدة؛ كل المواقع المراقَبة ترد 200 (بما فيها almtngl-ksa.com)؛ lamma.tahalufapp.com ما زال بلا DNS؛ أداة Netlify غير متاحة.
